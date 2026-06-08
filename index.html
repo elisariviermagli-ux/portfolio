@@ -54,29 +54,29 @@
 </header>
 
 <div class="project-row">        
-        <div class="project-visuals">
+        <div class="project-visuals"  onclick="router('page-kinaliada')">
             <img src="images/KINALIADA/KIN.1.jpeg" alt="plan complet de l'ile" class="project-img">
             <img src="images/KINALIADA/KIN.2.jpeg" alt="coupe texturée des chambres" class="project-img">
         </div>
 
-        <div class="project-id-card">
-            <ul class="id-details">
-                <li class="underline">KINALIADA</li>
-                <li>02.03.2026 - en cours</li>
-                <li>Kinaliada, 34977 Îles des Princes/Istanbul</li>  
-            </ul>
-        </div>
+<div class="project-id-card" onclick="router('page-kinaliada')">
+    <ul class="id-mosaic">
+        <li class="underline">KINALIADA</li>
+        <li>02.03.2026 - en cours</li>
+        <li>Kinaliada, 34977 Îles des Princes/Istanbul</li>
+    </ul>
+</div>
         
     </div>
 
     <div class="project-row">        
-        <div class="project-visuals">
+        <div class="project-visuals" onclick="router('page-ayvansaray')">
             <img src="images/AYVANSARAY/AYVA.1.jpeg" alt="Vue 1" class="project-img">
             <img src="images/AYVANSARAY/AYVA.2.png" alt="Vue 2" class="project-img">
         </div>
 
-        <div class="project-id-card">
-            <ul class="id-details">
+        <div class="project-id-card" onclick="router('page-ayvansaray')">
+            <ul class="id-mosaic">
                 <li class="underline">AYVANSARAY</li>
                 <li>26.09.2025  -  27.01.2026</li>
                 <li>Ayvansaray, Molla Şakir Sk. No:15, Fatih/İstanbul, Türkiye</li>  
@@ -86,13 +86,13 @@
     </div>
 
                 <div class="project-row">        
-        <div class="project-visuals">
+        <div class="project-visuals" onclick="router('page-penthievre')">
             <img src="images/PENTHIEVRE/PENTH.1.png" alt="Vue 1" class="project-img">
-            <img src="images/PENTHIEVRE/PENTH.3.jpeg" alt="Vue 2" class="project-img">
+            <img src="images/PENTHIEVRE/PENTH.7.webp" alt="Vue 2" class="project-img">
         </div>
 
-        <div class="project-id-card">
-            <ul class="id-details">
+        <div class="project-id-card" onclick="router('page-penthievre')">
+            <ul class="id-mosaic">
                 <li class="underline">PENTHIEVRE</li>
                 <li>01.07.2025  -  31.07.2025</li>
                 <li>Opération située au 1-3 rue de Penthièvre, Paris 8e</li>
@@ -103,13 +103,13 @@
     </div>
 
         <div class="project-row">        
-        <div class="project-visuals">
+        <div class="project-visuals" onclick="router('page-immerson')">
             <img src="images/IMMER.SON/IMMER.1.jpeg" alt="Vue 1" class="project-img">
             <img src="images/IMMER.SON/IMMER.2.jpeg" alt="Vue 2" class="project-img">
         </div>
 
-        <div class="project-id-card">
-            <ul class="id-details">
+        <div class="project-id-card" onclick="router('page-immerson')">
+            <ul class="id-mosaic">
                 <li class="underline">IMMER.SON</li>
                 <li>21.02.2025  - 10.06.2025</li>
                 <li>47-43 Rue de l'Ermitage, 75020 Paris</li>  
@@ -119,13 +119,13 @@
     </div>
 
             <div class="project-row">        
-        <div class="project-visuals">
+        <div class="project-visuals" onclick="router('page-maisons')">
             <img src="images/MAISONS.ASSOCIEES/MAISONS.1.jpeg" alt="Vue 1" class="project-img">
             <img src="images/MAISONS.ASSOCIEES/MAISONS.2.jpeg" alt="Vue 2" class="project-img">
         </div>
 
-        <div class="project-id-card">
-            <ul class="id-details">
+        <div class="project-id-card" onclick="router('page-maisons')">
+            <ul class="id-mosaic">
                 <li class="underline">LES MAISONS ASSOCIEES</li>
                 <li>04.10.2024  -  25.01.2025</li>
                
@@ -210,7 +210,31 @@
   
   <div class="project-row">
         
-        <div class="video-container-wrapper">
+    <div class="video-container-wrapper">
+            <div class="video-responsive">
+                <iframe src="https://www.youtube-nocookie.com/embed/5INynJFktb8" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="project-id-card">
+            <ul class="id-details">
+                <li class="video-title-style">Exîle</li>
+                <li>Court-métrage ; 2min20</li>
+                <li>2026</li>
+                <li class="video-description">Projet  exploration  mené  en  phase  d'analyse  du  projet  Kinaliada.  On  ressent,  retranscrit  différents  tableaux  sur  l'ile.  On  réfléchie  à  son  passé  historique  à  travers  la  notion  d'exile.</li>
+                <li class="video-description">Remerciment  :  Lorine  Lollioz</li>
+           
+            </ul>
+        </div>  
+  </div>  
+
+   <div class="project-row">
+        
+    <div class="video-container-wrapper">
             <div class="video-responsive">
                 <iframe src="https://www.youtube-nocookie.com/embed/MracNuOx-No" 
                 frameborder="0" 
@@ -222,20 +246,326 @@
 
         <div class="project-id-card">
             <ul class="id-details">
+                <li class="video-title-style">Agglomérat</li>
+                <li>Court-métrage ; 3min50</li>
                 <li>2025</li>
-                <li>Court-métrage</li>
-                <li></li>
-                <li></li>
+                <li class="video-description">Retranscription sensible suite à une enquête de terrain sur le site de Marne-la-Vallée. Traduire le ressentit du parcours et des lieux traversés. Collecte de texture et de matière, recherche de moyens expressifs pour exprimer une ambiance. Utilisation de la photographie, collecte de sons, collage et vidéo. </li>
+                <li class="video-description">Projet mené en collaboration avec LELONG-BLAN Pierre, NITSCHKE Lena, COULOMB-PREMEL Tilius, MALINCENCO Cassandra, SONNINO Viola</li>
             </ul>
-        </div>
+        </div>  
+  </div>
+
+   <div class="project-row">
         
+    <div class="video-container-wrapper">
+            <div class="video-responsive">
+                <iframe src="https://www.youtube-nocookie.com/embed/M5NbHyBQPJ8" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="project-id-card">
+            <ul class="id-details">
+                <li class="video-title-style">Immer.son</li>
+                <li>Séquence animée ; 1min24</li>
+                <li>2025</li>
+                <li class="video-description">Séquence  sonorisée  et  animée  parcourant  la  proposition  architecturale  de  centre  musical  et  d'artisanat  conçu  dans  le  cadre  du  projet  IMMER.SON</li>
+            </ul>
+        </div>  
+  </div>
+
+     <div class="project-row">
+        
+    <div class="video-container-wrapper">
+            <div class="video-responsive">
+                <iframe src="https://www.youtube-nocookie.com/embed/S9SJudNVMeo" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="project-id-card">
+            <ul class="id-details">
+                <li class="video-title-style">Gestes</li>
+                <li>Vidéo - expérimentation ; 4min</li>
+                <li>2025</li>
+                <li class="video-description">Retranscription par l'emploi de la superposition  de la diversité des gestes nécessaires au déroulement du chantier. Décomposer et  rendre lisibles les différentes étapes tout en respectant le rythme réel de leur mise en œuvre : enduire, poncer, peindre, nettoyer…</li>
+            </ul>
+        </div>  
+  </div>
+
+   <div class="project-row">
+        
+    <div class="video-container-wrapper">
+            <div class="video-responsive">
+                <iframe src="https://www.youtube-nocookie.com/embed/v4O18PGcI1Q" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="project-id-card">
+            <ul class="id-details">
+                <li class="video-title-style">Ayvansaray</li>
+                <li>Séquence photographique ; 2min55</li>
+                <li>2025</li>
+                <li class="video-description">Restranscription  audiovisuelle   de  cartes ,  images  et  ambiances sonores  -  zoom  et  dézoom  immersif  donnant  à voir  et   parcourir  le  quartier  d'Ayvansaray  </li>
+            </ul>
+        </div>  
+  </div>
+
+
+</section>
+
+<section id="page-kinaliada" class="view">
+
+<header>
+    <nav class="nav-bar">
+        <button onclick="router('page-home')">Elisa R.</button>
+        <button onclick="router('page-projects')">PROJETS</button>
+        <button onclick="router('page-gallery')">GALERIE</button>
+        <button onclick="router('page-videos')">AUDIOVISUEL</button>
+        <button onclick="router('page-contact')">contact</button>
+    </nav>
+</header>
+
+<div class="project-page">
+
+    <div class="project-media">
+    <img src="images/KINALIADA/KIN.1.jpeg">
+     <img src="images/KINALIADA/KIN.10.jpeg">
+     <img src="images/KINALIADA/KIN.9.jpeg">
+    <img src="images/KINALIADA/KIN.5.jpeg">
+    <img src="images/KINALIADA/KIN.6.jpeg">
+    <img src="images/KINALIADA/KIN.7.jpeg">
+    <img src="images/KINALIADA/KIN.8.jpeg">
+    <img src="images/KINALIADA/KIN.2.jpeg">
+    <img src="images/KINALIADA/KIN.3.jpeg">
+    <img src="images/KINALIADA/KIN.11.jpeg">
     </div>
 
+    <aside class="project-text">
+         <ul class="id-details">
+                <li class="video-title-style underline">KINALIADA</li>
+                <li>02.03.2026  -  </li>
+                <li>Kınalıada, Kınalı Çarşı Cd., 34977 Adalar/İstanbul, Turquie</li>
+                <li>Encadré  par  Aylin  Ayna  au  sein  de l'université Mimar  Sinan</li>
+                <li class="video-description">Projet de foyer pour enfants développé sur l’île de Kinaliada. Elle est la première des 4 îles habitées et accessibles en ferry au large d’Istanbul, surnommées « Îles aux Princes ».</li>
+                <li class="video-description">Analyse de l'île, de ses caractéristiques environnementales, de son histoire. Cartes à échelle paysagère permettant de comprendre les dynamiques entre la biodiversité et le bâti, au centre, au port. Analyse de l'ensoleillement et du vent, que l'on prend en compte pour choisir et positionner le projet sur l'île. Proposition de projet alliant un programme type foyer (chambres, espace de restauration, espaces dédiés aux fonctions des encadrants, infirmerie…), et un programme culturel et ludique permettant de s'ouvrir à l'environnement, à la culture et au reste de la ville (piscine marine naturelle « Deniz Hamami », bibliothèque, espaces potager, espaces ouverts extérieurs admettant des évènements et ateliers…). La question du rapport à la nature et du rapport à l'enfance est primordiale. La modularité crée des espaces poreux, entre l'intérieur et l'extérieur ; elle crée un caractère appropriable. L'architecture fait jeu.</li>
+            </ul>
+        </aside>
+
+</div>
+
 </section>
 
-<section id="page-detail" class="view">
-    <div id="detail-content"></div>
+<section id="page-ayvansaray" class="view">
+
+<header>
+    <nav class="nav-bar">
+        <button onclick="router('page-home')">Elisa R.</button>
+        <button onclick="router('page-projects')">PROJETS</button>
+        <button onclick="router('page-gallery')">GALERIE</button>
+        <button onclick="router('page-videos')">AUDIOVISUEL</button>
+        <button onclick="router('page-contact')">contact</button>
+    </nav>
+</header>
+
+<div class="project-page">
+
+    <div class="project-media">
+    <img src="images/AYVANSARAY/AYVA.3.webp">
+    <img src="images/AYVANSARAY/AYVA.16.png">
+    <img src="images/AYVANSARAY/AYVA.17.png">
+    <img src="images/AYVANSARAY/AYVA.4.webp">
+    <img src="images/AYVANSARAY/AYVA.6.webp">
+    <img src="images/AYVANSARAY/AYVA.7.webp">
+    <img src="images/AYVANSARAY/AYVA.8.webp">
+    <img src="images/AYVANSARAY/AYVA.9.webp">
+    <img src="images/AYVANSARAY/AYVA.10.webp">
+    <img src="images/AYVANSARAY/AYVA.11.webp">
+    <img src="images/AYVANSARAY/AYVA.12.webp">
+    <img src="images/AYVANSARAY/AYVA.13.webp">
+    <img src="images/AYVANSARAY/AYVA.14.webp">
+    <img src="images/AYVANSARAY/AYVA.15.webp">
+    <img src="images/AYVANSARAY/AYVA.18.png">
+    
+    </div>
+
+    <aside class="project-text">
+         <ul class="id-details">
+                <li class="video-title-style underline">AYVANSARAY</li>
+                <li>26.09.25  -  27.01.26</li>
+                <li>Ayvansaray, Molla Şakir Sk. No:15, Fatih/İstanbul, Türkiye</li>
+                <li>Encadré  par Erdem Ceylan au sein de l’université Mimar Sinan</li>
+                <li class="video-description">Étude du patrimoine culturel du quartier d’Ayvansaray et développement d’un projet muséographique et d'un  parcours urbain.</li>
+                <li class="video-description">Projet permettant le contact, la reconstitution et la valorisation de l’histoire longue du quartier, la reconnaissance et le partage de son patrimoine architectural sous tension. De pair avec la conception d’un musée historique et parcours urbain, un projet de recherche théorique est mené, mettant en relation le contexte historique et politique d’Istanbul avec la pratique de la promenade architecturale. </li>
+                <li class="video-description">La question de la carte non-objective et la manière de représenter est centrale dans l’étude de site et nourrit la conception du projet architecturale. Le musée est construit de manière à retranscrire l’expérience d’une promenade dans le quartier, dans l’articulation des espaces, la transparence établie entre les zones publiques et privées et les références formelles et matérielles. À travers le dialogue évoqué entre un bâtiment et le site dans lequel il s’inscrit, on cherche à questionner le rapport entre l’usager, le visiteur, le piéton et sa perception des différentes strates géographiques et symboliques du territoire. L’architecture devient pour l’homme un outil perceptif et sensoriel permettant de le connecter aux enjeux implicites que porte une urbanité. Cette capacité de perception permet de transformer à terme notre rapport phénoménologique à la ville afin de mieux observer et de s’équiper face aux enjeux contemporains qui la menacent.</li>
+            </ul>
+        </aside>
+
+</div>
+
 </section>
+
+<section id="page-penthievre" class="view">
+
+<header>
+    <nav class="nav-bar">
+        <button onclick="router('page-home')">Elisa R.</button>
+        <button onclick="router('page-projects')">PROJETS</button>
+        <button onclick="router('page-gallery')">GALERIE</button>
+        <button onclick="router('page-videos')">AUDIOVISUEL</button>
+        <button onclick="router('page-contact')">contact</button>
+    </nav>
+</header>
+
+<div class="project-page">
+
+    <div class="project-media">
+    <img src="images/PENTHIEVRE/PENTH.1.png">
+    <img src="images/PENTHIEVRE/PENTH.5.png">
+    <img src="images/PENTHIEVRE/PENTH.2.jpeg">
+    <img src="images/PENTHIEVRE/PENTH.8.webp">
+    <img src="images/PENTHIEVRE/PENTH.11.webp">
+    <img src="images/PENTHIEVRE/PENTH.10.webp">
+    <img src="images/PENTHIEVRE/PENTH.7.webp">
+    <img src="images/PENTHIEVRE/PENTH.6.png">
+    
+    </div>
+
+    <aside class="project-text">
+         <ul class="id-details">
+                <li class="video-title-style underline">PENTHIÈVRE</li>
+                <li>01.07.2025  -  31.07.2025</li>
+                <li>Opération située au 1-3 rue de Penthièvre, Paris 8e.</li>
+                <li>Stage  mené  au  sein  de  l’agence NDA – Noël Dominguez Architecte. </li>
+                <li class="video-description">Galerie d’art rue Penthièvre.  Participation dans le cadre d’un stage au sein de l’agence NDA – Noël Dominguez Architecte. Les locaux, anciennement occupés par un supermarché Franprix, ont fait l’objet d’une transformation dans l’objectif d’accueillir la Galerie Jocelyn Wolff quittant Romainville afin de s’implanter dans le quartier de la Madeleine.</li>
+                <li class="video-description">La production   réalisée  dans  le  cadre  du  stage  s’axe autour de trois cadres complémentaires permettant d’articuler différentes compétences,   moyens d’expression et dimensions : l’axe du geste, associé à l’observation des processus constructifs et au suivi de chantier ; l’axe de la conception, intégrant production, adaptation et réemploi ; l’axe culturel et historique, relatif à l’analyse du contexte urbain et patrimonial du projet.</li>
+                <li class="video-description">‍Dans le cadre de ce stage ont été réalisés : une étude des gestes et des processus du chantier donnant lieu à une production audiovisuelle; des productions graphiques manuelles et digitales autour de la conception d’une famille de meubles modulaires réemployant des éléments de la précédente galerie située à Romainville ; une productions cartographiques liant cinéma et quartier afin de proposer une visite culturelle permettant de contextualiser et situer la galerie dans le temps et l’espace.</li>
+            </ul>
+        </aside>
+
+</div>
+
+</section>
+
+<section id="page-immerson" class="view">
+
+<header>
+    <nav class="nav-bar">
+        <button onclick="router('page-home')">Elisa R.</button>
+        <button onclick="router('page-projects')">PROJETS</button>
+        <button onclick="router('page-gallery')">GALERIE</button>
+        <button onclick="router('page-videos')">AUDIOVISUEL</button>
+        <button onclick="router('page-contact')">contact</button>
+    </nav>
+</header>
+
+<div class="project-page">
+
+    <div class="project-media">
+            <div class="video-container-wrapper">
+            <div class="video-responsive">
+                <iframe src="https://www.youtube-nocookie.com/embed/nQFO-b3oK4I" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen></iframe>
+            </div>
+        </div>
+    <img src="images/IMMER.SON/IMMER.13.jpeg">
+    <img src="images/IMMER.SON/IMMER.11.jpeg">
+    <img src="images/IMMER.SON/IMMER.9.jpeg">
+    <img src="images/IMMER.SON/IMMER.4.webp">
+    <img src="images/IMMER.SON/IMMER.3.gif">
+                <div class="video-container-wrapper">
+            <div class="video-responsive">
+                <iframe src="https://www.youtube-nocookie.com/embed/C49LeZv82ZI" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen></iframe>
+            </div>
+        </div>
+    <img src="images/IMMER.SON/IMMER.6.webp">
+    <img src="images/IMMER.SON/IMMER.7.webp">
+    <img src="images/IMMER.SON/IMMER.2.jpeg">
+    <img src="images/IMMER.SON/IMMER.15.png">
+    <img src="images/IMMER.SON/IMMER.16.png">
+    <img src="images/IMMER.SON/IMMER.8.webp">
+    <img src="images/IMMER.SON/IMMER.14.png">
+
+
+    
+    </div>
+
+    <aside class="project-text">
+         <ul class="id-details">
+                <li class="video-title-style underline">IMMER.SON</li>
+                <li>21.02.2025  - 10.06.2025</li>
+                <li>47-43 Rue de l'Ermitage, 75020 Paris</li>
+                <li>  Encadré  par  Noel  Dominguez  au  sein  de  l'ENSA  Paris-Belleville</li>
+                <li class="video-description">Projet exploratoire et expérimental d’étude de site et conception d’un tiers lieu agissant comme centre musical et atelier de luthier associatif dans le quartier de Belleville. Les analyses et propositions sont produites avec la notion de sonorité comme enjeu central. La première phase du projet consiste en l’étude du site en se focalisant sur son paysage sonore. Des outils spécifiques à ce domaine sont utilisés dans l’objectif de collecter des données et les visualiser : sonomètre pour mesurer les décibels et établir un profil sonore des rues alentours, spectrogramme pour visualiser les enregistrements sonores sous forme d’empreinte visuelle désignée comme « paysage sonore » ou encore outils numériques permettant la décomposition et recomposition des pistes enregistrées sur site pour simuler différentes ambiances et à terme intégrer la présence sonore du futur projet dans le paysage sonore du site. Conception de cartes et coupes destinées à communiquer l’empreinte sonore du site. La décomposition et classification définissent différents composants sonores d’un paysage urbain permettant de décrire une spatialité comme une musique. </li>
+                <li class="video-description">La seconde phase est marquée quant à elle par l’application d’une logique de composition sonore et musicale à un programme architectural. Différents composants architecturaux sont caractérisés par des rythmes musicaux en fonction du rythme donné au parcours du lieu. Le lieu est pensé pour varier les différentes ambiances acoustiques traversées, en fonction de leur matérialité et de leur géométrie.</li>
+
+            </ul>
+        </aside>
+
+</div>
+
+</section>
+
+<section id="page-maisons" class="view">
+
+<header>
+    <nav class="nav-bar">
+        <button onclick="router('page-home')">Elisa R.</button>
+        <button onclick="router('page-projects')">PROJETS</button>
+        <button onclick="router('page-gallery')">GALERIE</button>
+        <button onclick="router('page-videos')">AUDIOVISUEL</button>
+        <button onclick="router('page-contact')">contact</button>
+    </nav>
+</header>
+
+<div class="project-page">
+
+    <div class="project-media">
+    <img src="images/MAISONS.ASSOCIEES/MAISONS.6.jpeg">
+    <img src="images/MAISONS.ASSOCIEES/MAISONS.7.jpeg">
+    <img src="images/MAISONS.ASSOCIEES/MAISONS.8.jpeg">
+    <img src="images/MAISONS.ASSOCIEES/MAISONS.11.jpeg">
+    <img src="images/MAISONS.ASSOCIEES/MAISONS.3.jpeg">
+    <img src="images/MAISONS.ASSOCIEES/MAISONS.4.jpeg">
+    <img src="images/MAISONS.ASSOCIEES/MAISONS.2.jpeg">
+    <img src="images/MAISONS.ASSOCIEES/MAISONS.9.jpeg">
+    <img src="images/MAISONS.ASSOCIEES/MAISONS.10.jpeg">
+    <img src="images/MAISONS.ASSOCIEES/MAISONS.12.jpeg">
+    </div>
+
+    <aside class="project-text">
+         <ul class="id-details">
+                <li class="video-title-style underline">LES MAISONS ASSOCIEES</li>
+                <li>04.10.2024  -  25.01.2025</li>
+                <li>  Encadré  par  Gaelle  Breton  au  sein  de  l'ENSA  Paris-Belleville</li>
+                <li>Remerciements  :  Joseph  Maussion,  Joseph  Helou</li>
+                <li class="video-description">Projet d’architecture domestique divisé en une phase de recherche et d’analyse puis de conception individuelle de 15 maisons associées au sein d’une parcelle de 3800 m². Les sujets des interactions entre voisins, des vues, du vis-à-vis, de l’intimité, du confort climatique et de l’installations en pente sont traités lors de ces deux phases. On réinvestit les notions extraites de la phase analytique dans le développement du projet de lotissement. Différents types de logements adaptés à une diversité de modules familiaux sont proposés.ues liant cinéma et quartier afin de proposer une visite culturelle permettant de contextualiser et situer la galerie dans le temps et l’espace.</li>
+                <li class="video-description">Au travers d’un jeu de déblais-remblais, la circulation au sein du projet et l’expérience thermique des habitations est dynamisée. Les unités semi-enterrées sont desservies par un mail central. On joue sur trois niveaux : le niveau 0 sur lequel sont posés les T3 et T4, le niveau +1.50 m sur lequel on installe le mail et le niveau -1.50 m dans lequel les T5 viennent se loger. L’utilisation d’outils permettant l’adoption de stratégies bioclimatiques est au cœur du projet : l’orientation et le placement des pièces en fonction des vents et de la luminosité, les configurations évoluant au cours des saisons, l’usage de brise-soleil, la géométrie et la matérialité favorisant une bonne inertie thermique</li>
+                <li class="video-description">Projet analysé en première phase : Les clairières des monges, Cornebarrieu, 2015 - projet de lotissement de 103 maisons en bordure de Toulouse conçues par l’agence PPA Architectures. Analyse menée en collaboration avec Lana Peuron et Léanne Pernet</li>
+            </ul>
+        </aside>
+
+</div>
+
+</section>
+
 
 <section id="page-contact" class="view">
     <div id="detail-content"></div>
